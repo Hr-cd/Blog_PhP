@@ -2,7 +2,7 @@
 	### EDIT HERE ###
 	// DB CONNECT INFO
 	$db_host = "localhost";
-	$db_name = "DB_NAME_HERE";
+	$db_name = "blog_admin_db";
 	$db_user = "root";
 	$db_pw = "";
 	// DB TABLE INFO

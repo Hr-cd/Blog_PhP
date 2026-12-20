@@ -1,5 +1,5 @@
 <?php
-$db = mysqli_connect('localhost', 'root', '', 'DB_NAME_HERE') or die("Database is not connected !");
+$db = mysqli_connect('localhost', 'root', '', 'blog_admin_db') or die("Database is not connected !");
 
 session_start();
 

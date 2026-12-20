@@ -1,3 +1,3 @@
 <?php //database connection
-	($GLOBALS["___mysqli_ston"] = mysqli_connect("localhost","root","","DB_NAME_HERE")); //host,user,password,database
+	($GLOBALS["___mysqli_ston"] = mysqli_connect("localhost","root","","blog_admin_db")); //host,user,password,database
 ?>
